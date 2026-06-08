@@ -1,0 +1,16 @@
+[package]
+name = "apm_monitor"
+version = "0.1.0"
+edition = "2021"
+description = "Real-time game APM (Actions Per Minute) monitor with TUI"
+authors = ["You"]
+
+[[bin]]
+name = "apm"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.24"
+crossterm = "0.27"
+chrono    = "0.4"
+evdev = "0.13.2"
